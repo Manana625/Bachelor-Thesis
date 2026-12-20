@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="490" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <g transform="translate(239,244.1)">
+    <path id="Cresc" transform="translate(0.5,-0.1)" d="M-10.294,244.024C-120.274,194.616-114.952,47.723-1.21-0.128C-182.399-29.113-187.058,257.58-10.294,244.024Z" style="fill: rgb(254, 253, 255); stroke-linejoin: miter; visibility: visible; opacity: 1;" data-index="0"></path>
+    <use xlink:href="#Cresc" transform="rotate(51.42857)"></use>
+    <use xlink:href="#Cresc" transform="rotate(102.85714)"></use>
+    <use xlink:href="#Cresc" transform="rotate(154.28571)"></use>
+    <use xlink:href="#Cresc" transform="rotate(205.71429)"></use>
+    <use xlink:href="#Cresc" transform="rotate(257.14286)"></use>
+    <use xlink:href="#Cresc" transform="rotate(308.57143)"></use>
+  </g>
+</svg>
